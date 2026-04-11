@@ -48,7 +48,6 @@ EDA project analyzing delivery delays and operational inefficiencies using Pytho
 * Late deliveries significantly impacted revenue
 * Pet Shop department had the highest delay risk
 * Bulk orders showed slightly higher delays than single-item orders
-* Seasonal peaks indicated operational strain
 * Transfer payments showed higher risk (delays, cancellations, fraud)
 
 ## Project Structure
