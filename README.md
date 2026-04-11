@@ -53,7 +53,7 @@ EDA project analyzing delivery delays and operational inefficiencies using Pytho
 
 ## Project Structure
 
-* supply_chain_delay_analysis.ipynb → Full analysis
+* Projectt(EDA).ipynb → Full analysis
 
 ## Outcome
 
