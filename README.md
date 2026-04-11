@@ -12,8 +12,7 @@ EDA project analyzing delivery delays and operational inefficiencies using Pytho
 
 ## Tech Stack
 
-* Python (Pandas, NumPy)
-* Matplotlib, Seaborn
+* Python (Pandas, Matplotlib, Seaborn)
 * Google Colab
 
 ## Analysis Workflow
