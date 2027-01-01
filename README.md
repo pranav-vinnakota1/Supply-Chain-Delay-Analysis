@@ -48,7 +48,6 @@ EDA project analyzing delivery delays and operational inefficiencies using Pytho
 * Central America and Western Europe recorded First Class late-delivery rates of 95.50% and 95.25% across 4,382 and 4,312 records respectively, making them review priorities based on both rate and volume.
 * Pet Shop had the highest departmental late-delivery rate at 58.94%. Shipping-method mix and volume require further investigation before attributing this difference to the department.
 * Customer segments showed similar late-delivery rates, ranging from 54.72% to 55.07%. Bulk and single-item records also performed similarly, at 54.77% and 54.88%.
-* Approximately 18.08 million in the dataset's monetary units was associated with late-flagged records. This represents sales linked to those records, not proven revenue loss or recoverable savings.
 
 ## Project Structure
 
